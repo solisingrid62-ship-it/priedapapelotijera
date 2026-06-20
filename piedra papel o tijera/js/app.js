@@ -1,0 +1,1 @@
+function manos (piedra,papel,tijera){}
